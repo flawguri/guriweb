@@ -16,7 +16,7 @@
             const sound = new Audio("test.wav");
             const button = document.getElementById("beep");
 
-            button>addEventListener("click", () => {
+            button.addEventListener("click", () => {
                 sound.currentTime = 0;
                 sound.play();
             });
