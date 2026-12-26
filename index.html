@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>guriweb</title>
+    </head>
+    <body>
+        <img src="IMG_2742 1 - traced.png" width="400">
+        <p><a href="music.html">music</a></p>
+        <p><a href="samples.html">samples</a></p>
+
+        <button id="beep">:3</button>
+
+        <script>
+            const sound = new Audio("test.wav");
+            const button = document.getElementById("beep");
+
+            button>addEventListener("click", () => {
+                sound.currentTime = 0;
+                sound.play();
+            });
+        </script>
+    </body>
+</html>
